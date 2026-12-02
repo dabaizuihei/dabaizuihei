@@ -25,44 +25,69 @@
 
 [![MBTI](https://img.shields.io/badge/MBTI-ENTJ-C54B8C?style=for-the-badge)](https://www.16personalities.com/entj-personality) [![Location](https://img.shields.io/badge/Location-Chengdu%2C%20China%20%2F%20Hohhot%2C%20China-4B8BBE?style=for-the-badge)]() [![Birth](https://img.shields.io/badge/Birth-2007--01-F2A33C?style=for-the-badge)]()
 
-🚹生理男心理男/喜欢搞点小抽象/年龄外貌严重不符/话痨&说话直见谅
+Ta们都叫我 **白师傅/白老师** 其实你想叫什么都可以
+
+❌**雷** *背刺 / 无回应的白嫖 / 其余大众雷点*
+
+✅**喜** *友善互动 / 交流 / 情绪价值交换欢迎*
+
+🚹生理男心理男 / 喜欢搞点小抽象 / 年龄外貌严重不符 / 话痨&说话直见谅 / 欢迎找我喝酒 / 半个交通爱好者
+
+### Games / 游戏
+
+* **Online** - Minecraft / Stardew Valley / Blue Archive / Cities Skylines / Delta Force / Arknights Endfield / …
+* **Offline** - Maimai / Chunithum / ONGEKI / Initial D / …
+
+休闲玩家
+
+### Music / 音乐
+
+Vocaloid China / ChiliChill / ヨルシカ / 羅大佑 / 万能青年旅店 / A公馆 / …
+
+### Device / 设备
+
+FULUK DTX-1800 / ROHDE&SCHWARZ ZVH8 / ROHDE&SCHWARZ RTM2032 / FLIR E8 / CETC AV36210 / CETC AV2432 / NanoVNA-F V2 / …
+
 
 ## Skills / 技能
 
-### System & Ops / 系统与运维
+### Code & Ops / 系统与运维
 
-* **Linux / Windows / macOS** - Server deployment & maintenance
-* **CCTV engineering / Switch config**
-* **Fluke DTX-1800** - Cable certification
+* **Dev** - Python / C++ / Shell
+* **OS** - Ubuntu / Windows / macOS / Android
+* **Stack** - Docker / UniApp / ROS
+* **Network Engineering** - Cabling / Fluke Test / Switching / VLAN / Wi-Fi AP / Venue Network
 
-### Hardware / 硬件与电子
+### Geek & Hardware / 极客与硬件
 
-* **LCEDA** - Schematic & PCB layout
-* **SMD / DIP** - Soldering & circuit debugging
-* **Arduino** - Development
-* **Ham radio** - Class B license ｜ Callsign BH3HTA
+* **EDA** - Schematic & PCB Layout
+* **Circuit** - SMD / DIP Soldering
+* **MCU** - Arduino / ESP32 / STM32
+* **Radio** - Amateur Radio / Class B Linces / Callsign BH3HTA / FT8 / SSB / CW
 
 ### Design & Frontend / 设计与前端
 
-* **Photoshop / Illustrator / Premiere / DaVinci Resolve / Lightroom**
-* **Figma / 即时设计** - UI design
-* **HTML / CSS / uni-app** - Agent-assisted development
+* **Graphic Design** - Photoshop / Illustrator / Lightroom
+* **Video Edit** - Premiere / DaVinci Resolve / 剪映
+* **UI Design** - Figma / 即时设计
+* **Frontend** - HTML / css / UniApp
 
-### Audio & Music / 音频与音乐
+### Music & Audio / 音乐与音频
 
-* **NetEase Cloud / Tencent** - Certified indie musician
-* **FL Studio / Logic Pro / Vocaloid / ACE Studio** - Composing & mixing
-* Accordion / Harmonica / Electric Guitar (Amateur)
+* **Music** - NetEase Cloud Certified Musician / Tencent Certified Musician
+* **Mixing** - FL Studio / Logic Pro
+* **Produce** -  Vocaloid / ACE Studio
+* **Instrument** - Accordion / Kazoo / Electric Guitar (Amateur)
 
 ### Live Event Tech / 现场活动技术
 
-* **Resolume Arena / Kommander T1** - VJ & LED screen control
-* **MA / Tiger / KingKong** - Lighting consoles
-* **MIDAS M32 / Behringer X32** - Digital mixer
-* **OBS / vMix** - Live streaming
+* **Video Control** - Resolume Arena / Kommander T1 / Pro Video Player
+* **Lighting Consoles** - MA / Tiger / KingKong
+* **Mixer Consoles** - MIDAS M32 / Behringer X32
+* **Broadcast** - OBS / vMix
 
 
-## Experience / 经历
+## Project Experience / 项目经历
 
-* **Ouhe 1st/2nd/3rd** (Beijing) - 2025-Now - VJ
+* **Ouhe 1st/2nd/3rd** (Beijing) - 2025~Now - VJ
 * **Doll Weekend 10** (Canton) - 2023 - Designer & VJ
