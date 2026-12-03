@@ -33,12 +33,20 @@ Ta们都叫我 **白师傅/白老师** 其实你想叫什么都可以
 
 🚹生理男心理男 / 喜欢搞点小抽象 / 年龄外貌严重不符 / 话痨&说话直见谅 / 欢迎找我喝酒 / 半个交通爱好者
 
+不定期全国闪现 欢迎来找我玩
+
+全平台私信开放
+
+### Kigurumi / 着ぐるみ
+
+* **Character** - Sorai Saki [Blue Archive] / Otose Kotama [Blue Archive] / Shirao Eri [Blue Archive] / Luo tianyi [Vsinger]
+
 ### Games / 游戏
 
 * **Online** - Minecraft / Stardew Valley / Blue Archive / Cities Skylines / Delta Force / Arknights Endfield / …
 * **Offline** - Maimai / Chunithum / ONGEKI / Initial D / …
 
-休闲玩家
+休闲玩家 偶尔上线 欢迎来找我玩
 
 ### Music / 音乐
 
